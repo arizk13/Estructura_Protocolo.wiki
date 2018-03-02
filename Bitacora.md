@@ -29,6 +29,7 @@ Este trabajo consiste en una investigación de campo, donde se realizarán entre
 ##### Objetivo general
 >Desarrollar una aplicación web para el personal correspondiente, en apoyo al monitoreo y control de proveedores. 
 ## Antecedentes
+
 ## Metodología
 ## Recursos materiales y humanos
 ## Alcances o Metas
