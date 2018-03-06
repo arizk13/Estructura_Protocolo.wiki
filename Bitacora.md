@@ -29,7 +29,34 @@ Este trabajo consiste en una investigación de campo, donde se realizarán entre
 ##### Objetivo general
 >Desarrollar una aplicación web para el personal correspondiente, en apoyo al monitoreo y control de proveedores. 
 ## Antecedentes
-
+##### **La bitácora o diario de campo**
+> Es uno de los instrumentos utilizados dentro de la etnografía para el registro de datos
+es el diario de campo o la bitácora, aunque cabe hacer la aclaración que se utiliza más el término diario de campo en el 
+ámbito educativo, y bitácora en el área social. Haciendo un poco de historia en lo
+que se refiere al surgimiento de la bitácora como instrumento de registro, existen
+muy pocas referencias escritas que expliquen el origen del concepto de bitácora,
+sin embargo, se reconoce su origen entre la actividad náutica como un pequeño
+espacio que tenían los buques en el puente, en donde se encontraba el timón, la
+aguja de marea, el libro de anotación de las rutas y demás elementos del gobierno
+de la nave.
+Posteriormente el concepto de *bitácora se ajustó solo a la libreta de registro
+cronológico de sucesos* que el piloto, en sus respectivas guardias, anotaba con
+claves y datos respecto del estado de la atmósfera, observaciones astronómicas,
+los vientos, la dirección y velocidad del buque, el estado de la maquinaria y
+equipo, así como las distancias navegadas, entre otros aspectos que se
+consideraban importantes.
+Con el tiempo, la utilidad de la bitácora se fue retomando por las diversas
+profesiones y actividades laborales. En la construcción se le conoce como la
+bitácora de obra. *Otros lo denominan libreta de registro*, en educación se re definió
+como libro o libreta de campo, e incluso en la red internet, actualmente se le
+conoce como weblog para referirse al sitio donde periódicamente se recopilan y
+actualizan cronológicamente textos o artículos de uno o varios autores donde el
+mas reciente aparece primero, de tal forma que ahora se pueden encontrar weblog
+de tipo personal, periodístico, empresarial y tecnológico entre otros.
+Actualmente, la bitácora, con sus diferentes denominaciones y significados, es un
+elemento de gran utilidad en prácticamente todos los campos laborales y es
+considerada como la más fiel versión escrita que conforma la verdadera historia en
+cualquier organización social.
 ## Metodología
 ## Recursos materiales y humanos
 ## Alcances o Metas
