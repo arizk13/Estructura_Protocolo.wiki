@@ -87,7 +87,6 @@ cualquier organización social.
 |3  |Analista|Analizar e interpretar los datos de la empresa, Experiencia en la evaluacion de riesgos|100% durante el proyecto|
 |4  |Diseñador|Manejo de Photoshop, illustrator, in desing|80% durante el proyecto|
 |5  |Tester|Capacidad de abstracción y modelado, creatividad, pensamiento crítico y pragmatismo, conocimiento de negocio, planificar, diseñar, ejecutar y administrar las pruebas.|100% durante el proyecto|
-|6  |Arquitecto de solución|Manejo y solucion de conflictos|100% durante el proyecto|
 
 ## Alcances o Metas
 ## Cronograma
