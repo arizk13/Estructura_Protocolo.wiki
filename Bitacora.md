@@ -83,6 +83,7 @@ cualquier organización social.
 |No |Cargo        |Perfil    |Participación|
 |---|:------------|:--------:|------------:|
 |1  |ProgetManager|Manejo y solucion de conflictos|100% durante el proyecto|
+|2  |Programador  |Análisis, escritura de código, capacitaciones (si son requeridas)| 100% durante el proyecto|
 
 ## Alcances o Metas
 ## Cronograma
