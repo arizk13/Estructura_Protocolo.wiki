@@ -80,9 +80,10 @@ cualquier organización social.
 >  
 > * El mantenimiento es debido a que el programa puede tener errores, puede no ser del completo agrado del cliente o puede necesitar, eventualmente acoplarse a los cambios en su entorno. Esto no quiere decir que se rehace el programa, sino que sobre la base del ya existente se realizan algunos cambios. 
 ## Recursos materiales y humanos
-|:Personal de desarrollo           -|
-|:----------------------------------|
-|No.|Cargo   |Perfil  |Participación|
+|No |Cargo        |Perfil    |Participación|
+|---|:------------|:--------:|------------:|
+|1  |ProgetManager|Manejo y solucion de conflictos|100% durante el proyecto|
+
 ## Alcances o Metas
 ## Cronograma
 ## Citas y Referencias Bibliográficas
