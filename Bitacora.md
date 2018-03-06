@@ -59,7 +59,7 @@ elemento de gran utilidad en prácticamente todos los campos laborales y es
 considerada como la más fiel versión escrita que conforma la verdadera historia en
 cualquier organización social.
 ## Metodología
-> ### Modelo en Cascada
+##### Modelo en Cascada
 > La metodología usada en el desarrollo del proyecto fue la del Modelo en Cascada o también conocida como modelo clásico, modelo tradicional o modelo lineal secuencial.
 >   
 > Él método de la cascada es considerado como el enfoque clásico para el ciclo de vida del desarrollo de sistemas, se puede decir que es un método puro que implica un desarrollo rígido. está es una secuencia de actividades (o etapas) que consisten en el análisis de requerimientos, él diseño, la implementación, la integración, pruebas, etc.
