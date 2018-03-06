@@ -65,7 +65,7 @@ cualquier organización social.
 > Él método de la cascada es considerado como el enfoque clásico para el ciclo de vida del desarrollo de sistemas, se puede decir que es un método puro que implica un desarrollo rígido. está es una secuencia de actividades (o etapas) que consisten en el análisis de requerimientos, él diseño, la implementación, la integración, pruebas, etc.
 >   
 > se eligió usar esta metodología en el desarrollo del proyecto por que es caracterizada por ordenar de manera rigurosa las etapas del ciclo de vida del software y ya que en esta metodología en cada etapa se tiene que esperar la finalización de un punto anterior para continuar y debido a que todos los procesos ya se plantean y se definen es más fácil determinar costos y plazos a seguir en el desarrollo del proyecto.
-
+>
 > * El análisis de requerimientos consiste en reunir las necesidades del producto y casi siempre su salida es texto. 
 >  
 > * El diseño describe la estructura interna del producto y suele representarse con diagramas y texto. 
@@ -80,15 +80,33 @@ cualquier organización social.
 >  
 > * El mantenimiento es debido a que el programa puede tener errores, puede no ser del completo agrado del cliente o puede necesitar, eventualmente acoplarse a los cambios en su entorno. Esto no quiere decir que se rehace el programa, sino que sobre la base del ya existente se realizan algunos cambios. 
 ## Recursos materiales y humanos
-|No |Cargo        |Perfil    |Participación|
-|---|:------------|:--------:|------------:|
-|1  |ProgetManager|Manejo y solucion de conflictos|100% durante el proyecto|
-|2  |Programador  |Análisis, escritura de código, capacitaciones (si son requeridas)| 100% durante el proyecto|
-|3  |Analista|Analizar e interpretar los datos de la empresa, Experiencia en la evaluacion de riesgos|100% durante el proyecto|
-|4  |Diseñador|Manejo de Photoshop, illustrator, in desing|80% durante el proyecto|
-|5  |Tester|Capacidad de abstracción y modelado, creatividad, pensamiento crítico y pragmatismo, conocimiento de negocio, planificar, diseñar, ejecutar y administrar las pruebas.|100% durante el proyecto|
-
+##### Recursos Humanos
+> |No |Cargo        |Perfil    |Participación|
+> |---|:------------|:--------:|------------:|
+> |1  |ProgetManager|Manejo y solucion de conflictos|100% durante el proyecto|
+> |2  |Programador  |Análisis, escritura de código, capacitaciones (si son requeridas)| 100% durante el proyecto|
+> |3  |Analista|Analizar e interpretar los datos de la empresa, Experiencia en la evaluacion de riesgos|100% durante el proyecto|
+> |4  |Diseñador|Manejo de Photoshop, illustrator, in desing|80% durante el proyecto|
+> |5  |Tester|Capacidad de abstracción y modelado, creatividad, pensamiento crítico y pragmatismo, conocimiento de negocio, planificar, diseñar, ejecutar y administrar las pruebas.|100% durante el proyecto|
+> 
+> |Nombre|Cargo|
+> |----------------|----------:|
+> |Kenia Arizbeth Morgan Cruz|   |
+> |Angel Ivan Regules Bautista|  |
+> |Felipe de Jesus Flores Ramirez| |
+>***
+##### **Recursos Materiales**
+> * Portátil
+> * Información de Proveedores 
+> * Información de Bases de Datos
+> * Internet
 ## Alcances o Metas
+> * Tener una información más optimizada
+> * Producir un ahorro de tiempo en el momento de tener la recepción de producto
+> * Evitar el traspapelado de la documentación 
 ## Cronograma
 ## Citas y Referencias Bibliográficas
+>[Emilio Sanz, Consultores Documentales](http://sorprendemos.com/consultoresdocumentales/?p=364)
+___
+>[Pablo Dominguez,OPENCLASSROMS](https://openclassrooms.com/courses/gestiona-tu-proyecto-de-desarrollo/en-que-consiste-el-modelo-en-cascada)
 
