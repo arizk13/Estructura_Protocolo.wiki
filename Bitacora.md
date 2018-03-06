@@ -58,6 +58,26 @@ elemento de gran utilidad en prácticamente todos los campos laborales y es
 considerada como la más fiel versión escrita que conforma la verdadera historia en
 cualquier organización social.
 ## Metodología
+### Modelo en Cascada
+La metodología usada en el desarrollo del proyecto fue la del Modelo en Cascada o también conocida como modelo clásico, modelo tradicional o modelo lineal secuencial.
+  
+Él método de la cascada es considerado como el enfoque clásico para el ciclo de vida del desarrollo de sistemas, se puede decir que es un método puro que implica un desarrollo rígido. está es una secuencia de actividades (o etapas) que consisten en el análisis de requerimientos, él diseño, la implementación, la integración, pruebas, etc.
+  
+se eligió usar esta metodología en el desarrollo del proyecto por que es caracterizada por ordenar de manera rigurosa las etapas del ciclo de vida del software y ya que en esta metodología en cada etapa se tiene que esperar la finalización de un punto anterior para continuar y debido a que todos los procesos ya se plantean y se definen es más fácil determinar costos y plazos a seguir en el desarrollo del proyecto.
+
+* El análisis de requerimientos consiste en reunir las necesidades del producto y casi siempre su salida es texto. 
+ 
+* El diseño describe la estructura interna del producto y suele representarse con diagramas y texto. 
+ 
+* El desarrollo es la etapa en la cual se traduce el diseño para que sea comprensible por la máquina. Esta etapa va a depender estrechamente de lo detallado del diseño 
+ 
+* En las pruebas los elementos, ya programados, se ensamblan para componer el sistema y se comprueba que funciona correctamente y que cumple con los requisitos, antes de ser puesto. 
+ 
+* En la implementación el software obtenido se pone en producción. Se implantan los niveles software y hardware que componen el proyecto. La implantación es la fase con más duración y con más cambios en el ciclo de elaboración de un proyecto. Es una de las fases finales del proyecto. 
+ 
+* Durante la explotación del sistema de software pueden surgir cambios, bien para corregir errores o bien para introducir mejoras. Todo ello se recoge en los Documentos de Cambios. 
+ 
+* El mantenimiento es debido a que el programa puede tener errores, puede no ser del completo agrado del cliente o puede necesitar, eventualmente acoplarse a los cambios en su entorno. Esto no quiere decir que se rehace el programa, sino que sobre la base del ya existente se realizan algunos cambios. 
 ## Recursos materiales y humanos
 ## Alcances o Metas
 ## Cronograma
